@@ -1,0 +1,19 @@
+# Smithery / Glama remote MCP manifest for CastTranscript
+name: casttranscript
+displayName: CastTranscript Podcast Transcription
+description: Public Streamable HTTP MCP server for resolving Apple Podcasts, Spotify, Castbox & RSS episodes and accessing transcription guides, sample transcripts, and pre-parsed links.
+homepage: https://casttranscript.com/mcp
+transport:
+  type: streamable-http
+  url: https://casttranscript.com/mcp
+categories:
+  - Audio & Video
+  - Productivity
+  - Content Creation
+tags:
+  - podcast
+  - transcription
+  - srt
+  - show-notes
+  - rss
+  - n8n

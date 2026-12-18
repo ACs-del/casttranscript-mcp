@@ -1,0 +1,25 @@
+{
+  "name": "@casttranscript/mcp",
+  "version": "1.0.0",
+  "description": "Remote Streamable HTTP MCP server & directory kit for CastTranscript — resolve public Apple Podcasts, Spotify, Castbox & RSS episodes and inspect transcription workflows.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "podcast",
+    "transcription",
+    "srt",
+    "show-notes",
+    "casttranscript"
+  ],
+  "homepage": "https://casttranscript.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ACs-del/casttranscript-mcp.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://casttranscript.com/mcp"
+  }
+}
