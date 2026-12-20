@@ -1,8 +1,13 @@
 # CastTranscript MCP Server & Agent Skill
 
-Public Streamable HTTP **Model Context Protocol (MCP)** server, downloadable **Agent Skill (`SKILL.md`)**, and **n8n RSS automation blueprint** for [CastTranscript](https://casttranscript.com/) — resolve public Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS podcast episodes, inspect transcription specs/pricing, and hand off pre-parsed transcription links to AI assistants and automation pipelines.
+[![npm version](https://img.shields.io/npm/v/@casttranscript/mcp)](https://www.npmjs.com/package/@casttranscript/mcp)
+[![CastTranscript MCP server](https://glama.ai/mcp/servers/ACs-del/casttranscript-mcp/badge)](https://glama.ai/mcp/servers/ACs-del/casttranscript-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Public Streamable HTTP **Model Context Protocol (MCP)** server (`@casttranscript/mcp` on [npm](https://www.npmjs.com/package/@casttranscript/mcp)), downloadable **Agent Skill (`SKILL.md`)**, and **n8n RSS automation blueprint** for [CastTranscript](https://casttranscript.com/) — resolve public Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS podcast episodes, inspect transcription specs/pricing, and hand off pre-parsed transcription links to AI assistants and automation pipelines.
 
 - **Website**: https://casttranscript.com/
+- **npm Package**: `npm install @casttranscript/mcp` ([npmjs.com/package/@casttranscript/mcp](https://www.npmjs.com/package/@casttranscript/mcp))
 - **Remote MCP Endpoint**: `https://casttranscript.com/mcp` (Streamable HTTP JSON-RPC 2.0, **zero API key required**)
 - **Agent Playbook (`SKILL.md`)**: https://casttranscript.com/SKILL.md
 - **n8n Podcast Automation Guide**: https://casttranscript.com/n8n-podcast-transcript-automation
