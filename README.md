@@ -1,4 +1,6 @@
 # CastTranscript MCP Server & Agent Skill
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-acs-del-casttranscript-mcp-7fca6338/badge.svg)](https://www.tensorblock.co/mcp/servers/github-acs-del-casttranscript-mcp-7fca6338)
+
 
 [![npm version](https://img.shields.io/npm/v/@casttranscript/mcp)](https://www.npmjs.com/package/@casttranscript/mcp)
 [![CastTranscript MCP server](https://glama.ai/mcp/servers/ACs-del/casttranscript-mcp/badge)](https://glama.ai/mcp/servers/ACs-del/casttranscript-mcp)
